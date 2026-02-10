@@ -1,0 +1,62 @@
+{
+  "book_id": "victorian-british-documentary-memory-identity",
+  "title": "The Dispatch Box of Perpetual Transit",
+  "tagline": "When a Victorian spinster inherits her explorer father's chaotic journals, she must dismantle the myth of the man to uncover the truth of herself.",
+  "target_words": 69206,
+  "actual_words": 69206,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Legacy of Absence",
+    "The Archaeology of Memory",
+    "Colonial Inheritance and Its Discontents",
+    "The Stories We Keep and the Selves We Build"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Tuesday Crate of Salt and Disappointment",
+      "words": 7689
+    },
+    {
+      "ch": 2,
+      "title": "A Barricade of Ink and Untouched Trays",
+      "words": 7689
+    },
+    {
+      "ch": 3,
+      "title": "The Sigh of the Rusted Gate",
+      "words": 7689
+    },
+    {
+      "ch": 4,
+      "title": "The Grim Joke of *The Perseverance*",
+      "words": 7689
+    },
+    {
+      "ch": 5,
+      "title": "A Thursday for Reckoning Accounts",
+      "words": 7689
+    },
+    {
+      "ch": 6,
+      "title": "The Sea’s Vast, Indifferent Plain",
+      "words": 7689
+    },
+    {
+      "ch": 7,
+      "title": "A Ledger Closed with a Click",
+      "words": 7689
+    },
+    {
+      "ch": 8,
+      "title": "The Deep-Set Tendon of the Road",
+      "words": 7689
+    },
+    {
+      "ch": 9,
+      "title": "The Dispatch Box of Perpetual Transit",
+      "words": 7689
+    }
+  ]
+}
